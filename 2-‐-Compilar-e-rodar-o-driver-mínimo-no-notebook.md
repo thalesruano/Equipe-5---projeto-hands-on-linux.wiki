@@ -1,6 +1,7 @@
 Welcome to the Equipe-5---projeto-hands-on-linux wiki!
 
 **Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32**
+
 Resposta: Comando (sudo rmmod cd210x)
 
 
