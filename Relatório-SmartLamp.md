@@ -1,16 +1,5 @@
 Titulo: 1 - Montar o prototipo ESP32 e firmware a partir das especificações
 
-No experimento usamos o ESP32 V1.
-Usamos GND e 3V3 para alimnetar o circuito.
-O Led foi conectado ao GND e a um resistor de 220 Ohms que por sua vez foi conectado ao pino 2, que gera a saída que configura a luminosidade do Led.
-
-O LDR foi conectado ao GND e a um resistor de 10k Ohms que por sua vez foi conectado ao 3v3. O sinal do LDR é lido na interseção do LDR e o resitor, conectado ao pino 4 do ESP32. O pino 4 foi usado como ldrPin, consulta o valor cru lido do sensor LDR (0~4000).
-
- 
-
-<img width="558" height="335" alt="image" src="https://github.com/user-attachments/assets/23c71892-705b-4b1a-8668-4d0242938bc2" />
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-
 1. Objetivo
 
 Esta atividade teve como objetivo montar o protótipo inicial de SmartLamp utilizando um ESP32, um LED, 2 resistores com resistência de 220 ohms e 10kohms, 1 sensor de luminosidade, jumpers e 1 protoboard. 
@@ -78,4 +67,54 @@ Aterramento --> GND -----> Aterramento do circuito
 
 8. Testes realizados
 
+Após a montagem, foram realizados os seguintes testes:
 
+1. Verificação das conexões entre o ESP32, o LED e o sensor LDR;
+2. Upload do firmware para o ESP32;
+3. Verificação dos valores de LDR e LED (GET_LED) e (GET_LDR);
+4. Cobrir o sensor para reduzir a liminosidade;
+
+9. Foto da montagem
+
+<img width="558" height="335" alt="image" src="https://github.com/user-attachments/assets/23c71892-705b-4b1a-8668-4d0242938bc2" />
+
+10. BUGs enfrentados e possíveis soluções
+
+1. O led não acendia
+
+possíveis causas: 
+- polaridade invertida do LED;
+
+2. Utilizado um arduino e um ESP32 inicialmente
+
+1- Setup pessoal em casa e sem software instalados;
+2- versão de software incompatíveis;
+
+11. Resulatado da atividade
+
+Ao final da atividade, o protótipo foi montado e testado.
+
+O ESP32 foi capaz de:
+
+alimentar o circuito utilizando os pinos 3V3 e GND;
+controlar o LED conectado ao GPIO 2;
+realizar a leitura do sensor LDR pelo GPIO 4;
+apresentar os valores do sensor no monitor serial;
+responder às variações de luminosidade aplicadas ao LDR.
+
+A montagem está preparada para as próximas etapas do projeto, que incluem a comunicação serial com o Linux e a integração com o driver do SmartLamp.
+
+12. Alunos responsáveis pela atividade
+
+1. Thales Ruano
+- Realizou a montagem do circuito no protoboard;
+- Realizou os testes no monitor serial;
+- Analisou os valores obtidos no sensor.
+
+2. Elizeu
+- Desenvolveu o firmware;
+- Implementou a leitura analógica do LDR;
+
+3. Jackeline Dourado
+- Documentou os resultados da atividade;
+- Revisou o código e a documentação;
