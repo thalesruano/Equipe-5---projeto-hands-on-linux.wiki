@@ -19,7 +19,7 @@ Resposta: modinfo probe.ko | grep alias
 Obs: Comando é dentro da pasta do projeto
 
 
-**Listando os dispositivos USB (com o esp32 conectado) digite: lsusb, o esp32 aparede na 4ª linha**
+**Listando os dispositivos USB (com o esp32 conectado) digite: lsusb, o esp32 está na 4ª linha**
 
 
 <img width="907" height="115" alt="Listando_disp_ubb_conectados" src="https://github.com/user-attachments/assets/5aa01c5c-468b-48ce-9d65-28a10e9eb5ef" />
