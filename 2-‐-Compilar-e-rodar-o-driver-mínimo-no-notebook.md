@@ -42,7 +42,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Driver padrão na blacklist (Se não pôr ele fica dando conflito com o drive smartlamp)**
+**Driver padrão na blacklist (Se não pôr, ele fica dando conflito com o driver smartlamp)**
 
 
 <img width="1261" height="527" alt="Drive_padrão_inserido_na_blacklist" src="https://github.com/user-attachments/assets/7c0f39a0-ddf5-4680-a8b2-b8bc26062740" />
@@ -50,7 +50,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Verificar se drive minimo está carregango.**
+**Verificar se driver minimo está carregando e rodando.**
 
 
 <img width="912" height="76" alt="Verificar_se_driver_customizado_está_carregando" src="https://github.com/user-attachments/assets/64ae7266-c8bb-47ca-94b3-be769e9778b2" />
