@@ -18,7 +18,7 @@ Resposta: modinfo probe.ko | grep alias
 Obs: Comando é dentro da pasta do projeto
 
 
-**Compilando o driver minimo**
+**Compilando o driver minimo, tem dar o comando **make** dentro da pasta principal do projeto**
 
 
 
