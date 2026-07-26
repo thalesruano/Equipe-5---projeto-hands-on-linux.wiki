@@ -56,6 +56,8 @@ Obs: Comando é dentro da pasta do projeto
 <img width="912" height="76" alt="Verificar_se_driver_customizado_está_carregando" src="https://github.com/user-attachments/assets/64ae7266-c8bb-47ca-94b3-be769e9778b2" />
 
 
+<img width="840" height="188" alt="Compilando_e_rodando_driver_minimo" src="https://github.com/user-attachments/assets/4710acb6-b7cc-46ae-ad68-37377347536a" />
+
 
 
 
