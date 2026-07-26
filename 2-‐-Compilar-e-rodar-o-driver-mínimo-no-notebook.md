@@ -17,9 +17,14 @@ Resposta: modinfo probe.ko | grep alias
 
 Obs: Comando é dentro da pasta do projeto
 
-**Compilando e rodando o driver minimo **
+**Compilando o driver minimo **
 
-<img width="840" height="188" alt="Compilando_e_rodando_driver_minimo" src="https://github.com/user-attachments/assets/e87c2c65-7c65-451f-8cb2-e7699eae0bd3" />
+
+
+<img width="909" height="397" alt="Compilação_após_correções" src="https://github.com/user-attachments/assets/db0ed5f2-09c2-4279-838b-a5d81988dd7d" />
+
+
+
 
 
 
