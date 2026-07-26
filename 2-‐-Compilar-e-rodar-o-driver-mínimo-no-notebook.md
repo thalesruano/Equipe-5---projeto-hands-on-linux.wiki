@@ -10,7 +10,9 @@ Resposta: Comando (sudo rmmod cd210x)
 Resposta: modinfo probe.ko | grep alias
 
 
-Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartl<img width="913" height="57" alt="IDs_driver_smarlamp" src="https://github.com/user-attachments/assets/0188262d-741f-4be5-acfb-35faff9cb9f1" />amp
+Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp
+
+<img width="913" height="57" alt="IDs_driver_smarlamp" src="https://github.com/user-attachments/assets/0188262d-741f-4be5-acfb-35faff9cb9f1" />
 
 
 Obs: Comando é dentro da pasta do projeto
