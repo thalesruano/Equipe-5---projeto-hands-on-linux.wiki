@@ -41,6 +41,14 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
+**Driver padrão na blacklist (Se não pôr ele fica dando conflito com o drive smartlamp)**
+
+
+<img width="1261" height="527" alt="Drive_padrão_inserido_na_blacklist" src="https://github.com/user-attachments/assets/7c0f39a0-ddf5-4680-a8b2-b8bc26062740" />
+
+
+
+
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
 Resposta: Todos
