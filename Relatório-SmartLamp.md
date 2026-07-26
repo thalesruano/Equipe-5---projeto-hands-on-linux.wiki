@@ -69,10 +69,10 @@ Aterramento --> GND -----> Aterramento do circuito
 
 Após a montagem, foram realizados os seguintes testes:
 
-1. Verificação das conexões entre o ESP32, o LED e o sensor LDR;
-2. Upload do firmware para o ESP32;
-3. Verificação dos valores de LDR e LED (GET_LED) e (GET_LDR);
-4. Cobrir o sensor para reduzir a liminosidade;
+* Verificação das conexões entre o ESP32, o LED e o sensor LDR;
+* Upload do firmware para o ESP32;
+* Verificação dos valores de LDR e LED (GET_LED) e (GET_LDR);
+* Cobrir o sensor para reduzir a liminosidade;
 
 9. Foto da montagem
 
