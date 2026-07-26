@@ -28,6 +28,18 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
+**Inserindo Driver mininmo no kernel **
+
+
+
+
+<img width="921" height="64" alt="Inserindo_driver_no_kernel" src="https://github.com/user-attachments/assets/3a38c513-3bce-4009-90fc-4cff0ad79043" />
+
+
+
+
+
+
 
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
