@@ -4,8 +4,78 @@ No experimento usamos o ESP32 V1.
 Usamos GND e 3V3 para alimnetar o circuito.
 O Led foi conectado ao GND e a um resistor de 220 Ohms que por sua vez foi conectado ao pino 2, que gera a saída que configura a luminosidade do Led.
 
-O LDR foi conectado ao GND e a um resistor de 10k que por sua vez foi conectado ao 3v3. O sinal do LDR é lido na interseção do LDR e o resitor, conectado ao pino 4 do ESP32. O pino 4 foi usado como ldrPin, consulta o valor cru lido do sensor LDR (0~4000).
+O LDR foi conectado ao GND e a um resistor de 10k Ohms que por sua vez foi conectado ao 3v3. O sinal do LDR é lido na interseção do LDR e o resitor, conectado ao pino 4 do ESP32. O pino 4 foi usado como ldrPin, consulta o valor cru lido do sensor LDR (0~4000).
 
  
 
 <img width="558" height="335" alt="image" src="https://github.com/user-attachments/assets/23c71892-705b-4b1a-8668-4d0242938bc2" />
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+1. Objetivo
+
+Esta atividade teve como objetivo montar o protótipo inicial de SmartLamp utilizando um ESP32, um LED, 2 resistores com resistência de 220 ohms e 10kohms, 1 sensor de luminosidade, jumpers e 1 protoboard. 
+
+O circuito foi desenvolvido para permitir:
+
+1. Controle da intensidade do LED por meio do ESP32;
+2. A leitura da luminosidade ambiente utilizando o sensor LDR;
+3. A visualização do sensores lidos pelo sensor por meio do monitor serial;
+4. A preparação do protótipo para a futura integração com o driver linux.
+
+2. Componentes utilizados
+
+Foram utilizados os seguintes componentes:
+
+- 1 ESP32;
+- 1 Protoboard;
+- 1 LED;
+- 1 Sensor LDR;
+- 1 Resistor de 220Ω;
+- 1 Resistor de 10kΩ;
+- Jumpers;
+- 1 cabo USB para alimentação e comunicação com o ESP32.
+
+3. Alimentação do circuito
+
+O circuito foi alimentado diretamento pelo ESP32.
+Foram utilizados os seguintes pinos:
+
+3v3 --> Alimentação de 3,3V do circuito
+GND --> Aterramento do circuito
+
+4. Montagem do LED
+
+O LED foi conectado entre o GPIO 2 e o GND do ESP32. Para limitar a corrente elétrica e proteger o LED e o GPIO do ESP32, foi utilizado um resistor de 220Ω em série.
+
+Vale ressaltar que o GPIO 2 foi configurado como uma saída digital. Dessa forma, o ESP32 pode controlar o estado do LED e quando utilizada modulação PWM, também pode controlar a intensidade luminosa.
+
+5. Montagem do sensor LDR
+
+O sensor LDR foi conectado em conjunto com um resistor de 10 kΩ, formando um divisor de tensão.
+
+A montagem foi realizada da seguinte forma:
+O LDR foi conectado ao GND e a um resistor de 10k Ohms que por sua vez foi conectado ao 3v3. O sinal do LDR é lido na interseção do LDR e o resistor, conectado ao GPIO 4 do ESP32. O GPIO 4 foi usado como ldrPin, consulta o valor de leitura do sensor LDR (0~4000).
+
+No firmware, o GPIO 4 foi definido como o pino de leitura do sensor, exe: const int ldrPin = 4;
+
+obs.: Como o LDR  foi conectado entre o ponto de leitura e o GND, o comportamento observado é:
+* com maior incidência de luz, a resistência do LDR diminui e o valor lido tende a diminuir;
+* com menor incidência de luz, a resistência do LDR aumenta e o valor lido tende a aumentar.
+
+Esse comportamento pode variar caso a posição do LDR e do resistor no divisor de tensão seja invertida.
+
+6. Pinos utilizados
+
+LED ----------> GPIO 2 --> Controle do acionamento e da luminosidade
+LDR ----------> GPIO 4 --> Leitura analógica da luminosidade
+Alimentação --> 3V3 -----> Alimentação do circuito
+Aterramento --> GND -----> Aterramento do circuito
+
+7. Firmware Utilizado
+
+
+--------------colocar o codigo--------
+
+8. Testes realizados
+
+
