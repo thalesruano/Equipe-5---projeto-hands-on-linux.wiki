@@ -17,7 +17,8 @@ Resposta: modinfo probe.ko | grep alias
 
 Obs: Comando é dentro da pasta do projeto
 
-**Compilando o driver minimo **
+
+**Compilando o driver minimo**
 
 
 
@@ -28,7 +29,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Inserindo Driver mininmo no kernel **
+**Inserindo Driver mininmo no kernel**
 
 
 
@@ -45,6 +46,15 @@ Obs: Comando é dentro da pasta do projeto
 
 
 <img width="1261" height="527" alt="Drive_padrão_inserido_na_blacklist" src="https://github.com/user-attachments/assets/7c0f39a0-ddf5-4680-a8b2-b8bc26062740" />
+
+
+
+
+**Verificar se drive minimo está carregango.**
+
+
+<img width="912" height="76" alt="Verificar_se_driver_customizado_está_carregando" src="https://github.com/user-attachments/assets/64ae7266-c8bb-47ca-94b3-be769e9778b2" />
+
 
 
 
