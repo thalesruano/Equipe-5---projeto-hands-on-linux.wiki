@@ -3,7 +3,6 @@ Welcome to the Equipe-5---projeto-hands-on-linux wiki!
 Nesta etapa do projeto, realizamos o processo de remoção do driver padrão da interface USB do ESP32, identificação dos periféricos, compilação do módulo do kernel customizado e sua inserção no sistema.
 
 
-***
 
 
 **Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32**
@@ -12,10 +11,14 @@ Resposta: Comando (sudo rmmod cd210x)
 
 
 
-Resposta: modinfo probe.ko | grep alias
+
 
 
 **Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp**
+
+Resposta: modinfo probe.ko | grep alias
+
+
 
 <img width="913" height="57" alt="IDs_driver_smarlamp" src="https://github.com/user-attachments/assets/0188262d-741f-4be5-acfb-35faff9cb9f1" />
 
