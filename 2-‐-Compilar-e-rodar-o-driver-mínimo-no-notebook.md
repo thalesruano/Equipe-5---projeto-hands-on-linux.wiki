@@ -1,10 +1,14 @@
 Welcome to the Equipe-5---projeto-hands-on-linux wiki!
 
+Nesta etapa do projeto, realizamos o processo de remoção do driver padrão da interface USB do ESP32, identificação dos periféricos, compilação do módulo do kernel customizado e sua inserção no sistema.
+
+
+***
+
+
 **Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32**
 
 Resposta: Comando (sudo rmmod cd210x)
-
-
 
 
 
