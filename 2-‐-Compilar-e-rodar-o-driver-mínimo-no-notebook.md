@@ -33,7 +33,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Compilando o driver minimo, tem dar o comando **make** dentro da pasta do kernel**
+**Compilando o driver minimo, o comando **make** tem que ser dentro da pasta do kernel**
 
 
 
