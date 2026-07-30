@@ -5,7 +5,7 @@ Nesta etapa do projeto, realizamos o processo de remoção do driver padrão da 
 
 
 
-**Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32**
+**Descreva quais comandos de terminal você usou para descarregar o driver padrão do ESP32:**
 
 Resposta: Comando (sudo rmmod cd210x)
 
@@ -86,4 +86,8 @@ Obs: Comando é dentro da pasta do projeto
 
 **Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)**
 
-Resposta: Todos
+Jhonathas e Thales: Módulo e Execução: Compilação do módulo do kernel customizado, remoção/inserção de módulos no sistema e execução dos comandos de teste via terminal (rmmod, insmod, dmesg).
+
+Elizeu e Kevs: Configuração e Diagnóstico: Identificação dos aliases/IDs do Smartlamp via modinfo, configuração da blacklist do driver conflitante e validação dos dispositivos no barramento USB (lsusb).
+
+Abel e Jackeline: Suporte e Documentação: Resolução de erros no processo de build do kernel, auxílio no fluxo do Makefile e estruturação da documentação e evidências para a Wiki.
