@@ -5,7 +5,7 @@ Nesta etapa do projeto, realizamos o processo de remoção do driver padrão da 
 
 
 
-**Descreva quais comandos de terminal você usou para descarregar o driver padrão do ESP32:**
+**1-Descreva quais comandos de terminal você usou para descarregar o driver padrão do ESP32:**
 
 Resposta: Comando (sudo rmmod cd210x)
 
@@ -14,7 +14,7 @@ Resposta: Comando (sudo rmmod cd210x)
 
 
 
-**Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp**
+**2-Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp**
 
 Resposta: modinfo probe.ko | grep alias
 
@@ -26,14 +26,14 @@ Resposta: modinfo probe.ko | grep alias
 Obs: Comando é dentro da pasta do projeto
 
 
-**Listando os dispositivos USB (com o esp32 conectado) digite: lsusb, o esp32 está na 4ª linha**
+**3-Listando os dispositivos USB (com o esp32 conectado) digite: lsusb, o esp32 está na 4ª linha**
 
 
 <img width="907" height="115" alt="Listando_disp_ubb_conectados" src="https://github.com/user-attachments/assets/5aa01c5c-468b-48ce-9d65-28a10e9eb5ef" />
 
 
 
-**Compilando o driver minimo, o comando **make** tem que ser dentro da pasta do kernel**
+**4-Compilando o driver minimo, o comando **make** tem que ser dentro da pasta do kernel**
 
 
 
@@ -44,7 +44,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Inserindo Driver mininmo no kernel**
+**5-Inserindo Driver mininmo no kernel**
 
 
 
@@ -57,7 +57,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Driver padrão na blacklist (Se não pôr, ele fica dando conflito com o driver smartlamp)**
+**6-Driver padrão na blacklist (Se não pôr, ele fica dando conflito com o driver smartlamp)**
 
 
 <img width="1261" height="527" alt="Drive_padrão_inserido_na_blacklist" src="https://github.com/user-attachments/assets/7c0f39a0-ddf5-4680-a8b2-b8bc26062740" />
@@ -65,7 +65,7 @@ Obs: Comando é dentro da pasta do projeto
 
 
 
-**Verificar se driver minimo está carregando e rodando.**
+**7-Verificar se driver minimo está carregando e rodando.**
 
 
 <img width="912" height="76" alt="Verificar_se_driver_customizado_está_carregando" src="https://github.com/user-attachments/assets/64ae7266-c8bb-47ca-94b3-be769e9778b2" />
